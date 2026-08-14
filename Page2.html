@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- https://tailwind-portfolio-nishant-saini.vercel.app/ -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+
+<body>
+    <header class="border-b border-(--border-subtle) inset-x-0 bg-(--navbar-bg) backdrop-blur-xs fixed z-50 top-0">
+        <nav class="flex justify-between max-w-6xl mx-auto px-6 h-16 items-center">
+            <div class="flex items-center gap-2 text-(--text-3) text-sm hover:text-white transform-all duration-200">
+                <svg class="w-3.5 h-3.5 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg><a href="index.html">Portfolio</a>
+            </div>
+            <div><a href="">akriti<span class="text-amber-400 text-xl">.</span>dev</a></div>
+        </nav>
+    </header>
+
+    <section class="inset-x-0 bg-(--navbar-bg) mt-30">
+        <div class="max-w-6xl mx-auto px-6 h-auto border-b border-(--border)">
+            <div class="flex gap-3 items-center">
+                <div
+                    class="text-(--accent) text-xs border border-(--accent)/20 rounded-full px-3 py-1 bg-(--accent)/10 ">
+                    DevOps</div>
+                <div class="h-0.5 w-0.5 text-sm bg-taupe-600 rounded-full"></div>
+                <div class="text-xs text-(--text-4)">7 min read</div>
+                <div class="h-0.5 w-0.5 text-(--text-4) bg-taupe-600 rounded-full"></div>
+                <div class="text-xs text-(--text-4)">Beginner Friendly</div>
+            </div>
+
+            <div class="mt-10 font-bold font-serif flex flex-col gap-2.5">
+                <p class="text-4xl md:text-5xl">Docker Explained:</p>
+                <p class="text-4xl md:text-5xl ">Why Every Developer</p>
+                <p class="text-4xl md:text-5xl">Should Learn Containers</p>
+            </div>
+
+            <p class="max-w-2xl mt-8 text-(--text-2) font-light text-xl">If you've ever heard "it works on my
+                machine" - Docker is the fix. Here's everything you need to know to get started, explained simply.
+            </p>
+
+            <div class="flex gap-4 mt-9 mb-13 items-center">
+                <div
+                    class="border px-2 text-sm py-2 border-(--accent)/50 bg-(--accent)/10 rounded-full text-(--accent) font-bold">
+                    AM</div>
+                <div>
+                    <p class="text-sm font-semibold">Akriti Maurya</p>
+                    <p class="text-sm text-(--text-3)">August 1, 2026</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="w-full md:max-w-6xl mx-auto px-6 h-auto mt-10 flex ">
+            <div class="h-fit  hidden md:block flex flex-col gap-6 text-(--text-4) self-start text-xs w-3xl sticky top-24">
+                <p class="mb-5 uppercase hover:text-(--accent) transform-all duration-350 w-fit">Contents</p>
+                <ul class="flex flex-col gap-4">
+                    <li><a href="" class="hover:text-(--accent) transform-all duration-350 pb-3">The Problems</a></li>
+                    <li><a href="" class="hover:text-(--accent) transform-all duration-350">What is Docker?</a></li>
+                    <li><a href="" class="hover:text-(--accent) transform-all duration-350">Containers vs VMs</a></li>
+                    <li><a href="" class="hover:text-(--accent) transform-all duration-350">Key Concepts</a></li>
+                    <li><a href="" class="hover:text-(--accent) transform-all duration-350">Docker Compose</a></li>
+                    <li><a href="" class="hover:text-(--accent) transform-all duration-350">Why Teams Use It</a></li>
+                    <li><a href="" class="hover:text-(--accent) transform-all duration-350">Where to Start</a></li>
+                </ul>
+            </div>
+
+            <div class="p-0 md:flex flex-col  mx-auto pl-20 pr-40 gap-6">
+                <p class="tracking-normal leading-[30px] text-(--text-2)">
+                    Picture this: you spend two days building a feature on your laptop. Tests pass. Everything works.
+                    You push the code, your teammate pulls it down - and nothing runs. Error messages everywhere. Hours
+                    of debugging later, you discover the issue: different Node.js versions, a missing environment
+                    variable, or a system dependency that only exists on your machine.
+                </p>
+                <p class="tracking-normal leading-[30px] text-(--text-3) ">
+                    This problem is so common in software development that it has its own sarcastic phrase. Developers
+                    call it the "works on my machine" syndrome - and it has wasted more hours of developer time than
+                    almost anything else in the industry.
+                </p>
+                <p
+                    class="tracking-normal leading-[30px] text-(--text-2) mt-4 p-3 italic border-l-3 border-(--accent) pl-7">
+                    "It works on my machine" is not a solution. Docker makes it so the machine doesn't matter at all.
+                </p>
+                <p class="tracking-normal leading-[30px] text-(--text-3) ">
+                <p class="tracking-normal leading-[30px] text-(--text-3) ">
+                    This problem is so common in software development that it has its own sarcastic phrase. Developers
+                    call it the "works on my machine" syndrome - and it has wasted more hours of developer time than
+                    almost anything else in the industry.
+                </p>
+                </p>
+                <h2 class="pb-5 h-auto border-b border-(--border) text-2xl font-bold font-serif">
+                    What Exactly Is Docker?
+                </h2>
+                <p class="text-(--text-3) tracking-normal leading-[30px]">
+                    Docker is a platform that lets you package your application - along with everything it needs to run
+                    - into a single, portable unit called a <span class="text-white font-semibold">container</span>.
+                </p>
+                <p class="text-(--text-3) tracking-normal leading-[30px]">
+                    Think of it like a lunchbox. Instead of telling someone "go to the store, buy bread, find mustard,
+                    and oh by the way you need a specific brand of knife" - you just hand them the lunchbox. Everything
+                    they need is already inside, pre-packed, and ready to go. No assembly required.
+                </p>
+                <p class="text-(--text-3) tracking-normal leading-[30px]">
+                    That lunchbox runs the same way whether you open it on your laptop, your teammate's Windows PC, a
+                    server in Germany, or a cloud machine in Singapore. The contents - and how they behave - are always
+                    identical.
+                </p>
+                <h2 class="pb-5 h-auto border-b border-(--border) text-2xl font-bold font-serif">
+                    Containers vs Virtual Machines
+                </h2>
+                <p class="mt-3 text-(--text-3) tracking-normal leading-[30px]">
+                    Before Docker, the standard answer to "I need an isolated environment" was a <span
+                        class="text-white font-semibold"> Virtual Machine (VM)</span>. VMs work - but they're heavy.
+                    Each VM runs an entire operating system on top of your operating system. They take minutes to boot,
+                    eat up gigabytes of RAM, and feel sluggish.
+                </p>
+                <div class="flex gap-4">
+                    <div class="border border-(--border) bg-(--text-3)/7 rounded-2xl flex-1 p-5">
+                        <h3 class="mb-4 font-bold flex items-center gap-2">
+                            <div class="h-2 w-2 rounded-full animate-pulse bg-red-400"></div>Virtual Machine
+                        </h3>
+                        <ul class="space-y-3 text-xs">
+                            <li class="flex items-center gap-2 text-(--text-3)">
+                                <div class="h-1 w-1 bg-(--text-3) rounded-full"></div>Full OS inside every VM
+                                (gigabytes)
+                            </li>
+                            <li class="flex items-center gap-2 text-(--text-3)">
+                                <div class="h-1 w-1 bg-(--text-3) rounded-full"></div>Takes minutes to start
+                            </li>
+                            <li class="flex items-center gap-2 text-(--text-3)">
+                                <div class="h-1 w-1 bg-(--text-3) rounded-full"></div>Heavy on RAM and CPU
+                            </li>
+                            <li class="flex items-center gap-2 text-(--text-3)">
+                                <div class="h-1 w-1 bg-(--text-3) rounded-full"></div>Hard to share and version control
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="flex-1 border border-(--accent)/25 bg-(--text-3)/7 rounded-2xl p-5">
+                        <h3 class="mb-4 font-bold flex items-center gap-2">
+                            <div class="h-2 w-2 rounded-full animate-pulse bg-green-400"></div>Docker Container
+                        </h3>
+                        <ul class="space-y-3 text-xs">
+                            <li class="text-(--text-2) text-xs"><span
+                                    class="text-(--accent) font-bold mr-2">✓</span>Shares your OS kernel (megabytes)
+                            </li>
+                            <li class="text-(--text-2) text-xs"><span
+                                    class="text-(--accent) font-bold mr-2">✓</span>Starts in under a second</li>
+                            <li class="text-(--text-2) text-xs"><span
+                                    class="text-(--accent) font-bold mr-2">✓</span>Lightweight and efficient</li>
+                            <li class="text-(--text-2) text-xs"><span
+                                    class="text-(--accent) font-bold mr-2">✓</span>Easy to share via Docker Hub</li>
+                        </ul>
+                    </div>
+
+                </div>
+                <p class="text-(--text-3) my-3 tracking-normal leading-[30px]">
+                    Containers are so lightweight that you can run dozens of them on a single laptop simultaneously,
+                    each completely isolated from the others. This was simply not practical with virtual machines.
+                </p>
+                <h3 class="pb-5 h-auto border-b border-(--border) text-2xl font-bold font-serif mt-7">The Four Concepts
+                    You Need to Know</h3>
+                <p class="text-(--text-3) tracking-normal leading-[30px]">Docker has its own vocabulary. Once you
+                    understand these four terms, everything else clicks into place.</p>
+                <div class="flex flex-col gap-5 mt-5">
+                    <div class="flex border border-(--border) rounded-2xl bg-(--text-3)/10 px-5 py-5 gap-7">
+                        <div
+                            class="h-10 w-10 px-3 py-2 border border-(--accent)/70 rounded-lg centre text-(--accent) font-semibold bg-(--accent-dim)">
+                            01</div>
+                        <div>
+                            <h3 class="mb-2 font-bold">Image</h3>
+                            <p class="text-(--text-3) my-3 tracking-normal text-sm leading-[25px]">An image is the
+                                blueprint. It's a read-only template that describes exactly what should be inside a
+                                container - the operating system, the installed packages, your application code, and the
+                                startup commands. Think of it like a recipe. The recipe itself doesn't cook the food,
+                                but it tells you exactly how to.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex border border-(--border) rounded-2xl bg-(--text-3)/10 px-5 py-5 gap-7">
+                        <div
+                            class="h-10 w-10 px-3 py-2 border border-(--accent)/70 rounded-lg centre text-(--accent) font-semibold bg-(--accent-dim)">
+                            02</div>
+                        <div>
+                            <h3 class="mb-2 font-bold">Container</h3>
+                            <p class="text-(--text-3) my-3 tracking-normal text-sm leading-[25px]">A container is a
+                                running instance of an image. Following our recipe analogy: if an image is the recipe, a
+                                container is the actual cooked meal. You can spin up multiple containers from the same
+                                image, each completely independent of the others. Start them, stop them, delete them -
+                                the image remains untouched.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex border border-(--border) rounded-2xl bg-(--text-3)/10 px-5 py-5 gap-7">
+                        <div
+                            class="h-10 w-10 px-3 py-2 border border-(--accent)/70 rounded-lg centre text-(--accent) font-semibold bg-(--accent-dim)">
+                            03</div>
+                        <div>
+                            <h3 class="mb-2 font-bold">Dockerfile</h3>
+                            <p class="text-(--text-3) my-3 tracking-normal text-sm leading-[25px]">A Dockerfile is a
+                                plain text file where you write the instructions to build your image. It lives in your
+                                project folder alongside your code and can be committed to Git like any other file. This
+                                is what makes Docker so powerful - your environment becomes code. Reviewable, versioned,
+                                reproducible.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex border border-(--border) rounded-2xl bg-(--text-3)/10 px-5 py-5 gap-7">
+                        <div
+                            class="h-10 w-10 px-3 py-2 border border-(--accent)/70 rounded-lg centre text-(--accent) font-semibold bg-(--accent-dim)">
+                            04</div>
+                        <div>
+                            <h3 class="mb-2 font-bold">Docker Hub</h3>
+                            <p class="text-(--text-3) my-3 tracking-normal text-sm leading-[25px]">Docker Hub is like
+                                GitHub, but for Docker images. It's a public registry where you can push your images so
+                                others can pull and run them. It also hosts thousands of official images for popular
+                                tools - Node.js, PostgreSQL, Redis, Nginx - pre-built and ready to use in your project
+                                within seconds.</p>
+                        </div>
+                    </div>
+
+
+                </div>
+                <h3 class="pb-5 h-auto border-b border-(--border) text-2xl font-bold font-serif mt-7">Docker Compose:
+                    When One Container Isn't Enough</h3>
+                <p class="text-(--text-3) tracking-normal leading-[30px]">Real applications are rarely just one thing. A
+                    typical web app has a backend server, a database, a cache, maybe a background job worker, and a
+                    reverse proxy. That's five separate services, each needing its own environment.</p>
+                <p class="text-(--text-3) tracking-normal leading-[30px]">
+                    <span class="text-white font-semibold">Docker Compose</span> solves this. It lets you define all
+                    your services in a single configuration file. With one command, you can start your entire
+                    application stack - database included - in seconds. With another command, you can tear the whole
+                    thing dow
+                </p>
+
+                <div class="border border-(--border) bg-(--surface-solid) rounded-2xl mt-3 bg-(-) px-5 py-5 gap-3">
+                    <h3 class="uppercase tracking-wide text-(--text-3) text-xs font-semibold mb-5">Example: A Typical
+                        Web Stack</h3>
+                    <div class="flex items-center text-sm gap-2 mb-3">
+                        <div class="h-2 w-2 bg-blue-400 rounded-full"></div>
+                        <p class="text-(--text-2)"><span class="text-white font-semibold">api</span> - Your Node.js or
+                            Python backend</p>
+                    </div>
+                    <div class="flex items-center text-sm gap-2 mb-3">
+                        <div class="h-2 w-2 bg-green-400 rounded-full"></div>
+                        <p class="text-(--text-2)"><span class="text-white font-semibold">db</span> - PostgreSQL
+                            database</p>
+                    </div>
+                    <div class="flex items-center text-sm gap-2 mb-3">
+                        <div class="h-2 w-2 bg-red-400 rounded-full"></div>
+                        <p class="text-(--text-2)"><span class="text-white font-semibold">cache</span> - Redis for fast
+                            data access</p>
+                    </div>
+                    <div class="flex items-center text-sm gap-2 mb-3 border-b border-(--border) pb-4">
+                        <div class="h-2 w-2 bg-purple-400 rounded-full"></div>
+                        <p class="text-(--text-2)"><span class="text-white font-semibold">nginx</span> - Reverse proxy
+                            and static file server</p>
+                    </div>
+                    <p class="text-(--text-3) text-xs leading-[20px]">All four containers - with proper networking
+                        between them - spun up with a single command. Shut down cleanly with another. Every developer on
+                        the team gets the exact same setup.</p>
+                </div>
+                <p class="text-(--text-3) tracking-normal leading-[30px] mt-5 mb-5"> For local development especially,
+                    Docker Compose is a game-changer. New teammates can clone the repo, run one command, and have the
+                    full environment running on their machine in under a minute - regardless of what OS they're using.
+                </p>
+                <h3 class="pb-5 h-auto border-b border-(--border) text-2xl font-bold font-serif mt-7">Why Teams Love
+                    Docker</h3>
+                <p class="text-(--text-3) tracking-normal leading-[30px] mt-3">Docker has been adopted so widely because
+                    it solves problems at every stage of the software lifecycle - not just development.</p>
+                <div class="flex gap-5 justify-start">
+                    <div class="h-2 w-4 bg-(--accent) rounded-full mt-3"></div>
+                    <p class="text-(--text-3) tracking-normal leading-[30px]">
+                        <span class="font-semibold text-white">Consistent environments everywhere.</span> Development,
+                        testing, staging, production - they all run the same container. The gap between "it works
+                        locally" and "it crashes in production" shrinks dramatically.
+                    </p>
+                </div>
+                <div class="flex gap-5 justify-start">
+                    <div class="h-2 w-4 bg-(--accent) rounded-full mt-3"></div>
+                    <p class="text-(--text-3) tracking-normal leading-[30px]">
+                        <span class="font-semibold text-white">Faster onboarding. </span>Clone, run one command, done"
+                        onboarding is a reality with Docker. No more three-page setup guides that are outdated anyway.
+                        New team members are productive from day one.
+                    </p>
+                </div>
+                <div class="flex gap-5 justify-start">
+                    <div class="h-2 w-4 bg-(--accent) rounded-full mt-3"></div>
+                    <p class="text-(--text-3) tracking-normal leading-[30px]">
+                        <span class="font-semibold text-white">Easy scaling.</span> Because every container is isolated
+                        and stateless, spinning up 10 more instances of your API to handle traffic is straightforward.
+                        This is the foundation of modern cloud architecture.
+                    </p>
+                </div>
+                <div class="flex gap-5 justify-start">
+                    <div class="h-2 w-4 bg-(--accent) rounded-full mt-3"></div>
+                    <p class="text-(--text-3) tracking-normal leading-[30px]">
+                        <span class="font-semibold text-white">Works with everything.</span> Docker doesn't care what
+                        language or framework you're using. Node.js, Python, Go, Java, PHP - if it can run on Linux, it
+                        can run in a Docker container.
+                    </p>
+                </div>
+                <div class="flex gap-5 justify-start">
+                    <div class="h-2 w-4 bg-(--accent) rounded-full mt-3"></div>
+                    <p class="text-(--text-3) tracking-normal leading-[30px]">
+                        <span class="font-semibold text-white">Gateway to Kubernetes.</span> Once you understand Docker,
+                        you're ready to learn Kubernetes - the industry-standard system for managing containers at
+                        scale. Docker is step one of that journey.
+                    </p>
+
+                </div>
+                <h3 class="pb-5 h-auto border-b border-(--border) text-2xl font-bold font-serif mt-7">Where Should You
+                    Start?</h3>
+                <p class="tracking-normal leading-[30px] text-(--text-3) ">
+                    If you're a beginner, don't try to learn everything at once. Here's a simple, progressive path:
+                </p>
+                <div class="flex gap-5">
+                    <div
+                        class="flex justify-center items-center h-7 w-8 px-2 py-1.5 border border-(--border) rounded-full  text-xs text-(--text-2) bg-(--surface-code)">
+                        1</div>
+                    <div class="flex flex-col gap-2">
+                        <h3 class="text-sm">Install Docker Desktop</h3>
+                        <p class="text-sm text-(--text-3) leading-[20px]">Available for Mac, Windows, and Linux. It
+                            includes everything you need - the Docker engine, CLI, and a GUI dashboard. Download it from
+                            the official Docker website.</p>
+                    </div>
+                </div>
+                <div class="flex gap-5">
+                    <div
+                        class="flex justify-center items-center h-7 w-8 px-2 py-1.5 border border-(--border) rounded-full  text-xs text-(--text-2) bg-(--surface-code)">
+                        2</div>
+                    <div class="flex flex-col gap-2">
+                        <h3 class="text-sm">Run your first container</h3>
+                        <p class="text-sm text-(--text-3) leading-[20px]">Pull an official image from Docker Hub and run
+                            it. Try running a PostgreSQL or Redis container locally instead of installing them on your
+                            machine. This shows you the power of Docker immediately</p>
+                    </div>
+                </div>
+                <div class="flex gap-5">
+                    <div
+                        class="flex justify-center items-center h-7 w-8 px-2 py-1.5 border border-(--border) rounded-full  text-xs text-(--text-2) bg-(--surface-code)">
+                        3</div>
+                    <div class="flex flex-col gap-2">
+                        <h3 class="text-sm">Write a Dockerfile for your project</h3>
+                        <p class="text-sm text-(--text-3) leading-[20px]">Pick a small project you've already built and
+                            try containerizing it. Writing your first Dockerfile will teach you more than any tutorial -
+                            by building it, you'll understand what each piece does.</p>
+                    </div>
+                </div>
+                <div class="flex gap-5">
+                    <div
+                        class="flex justify-center items-center h-7 w-8 px-2 py-1.5 border border-(--border) rounded-full  text-xs text-(--text-2) bg-(--surface-code)">
+                        4</div>
+                    <div class="flex flex-col gap-2">
+                        <h3 class="text-sm">Learn Docker Compose</h3>
+                        <p class="text-sm text-(--text-3) leading-[20px]">Once you're comfortable with single
+                            containers, add a Compose file to manage multiple services together. This is what most real
+                            development workflows look like.</p>
+                    </div>
+                </div>
+
+                <p
+                    class="border border-(--accent)/20 rounded-2xl text-sm text-(--accent) leading-[25px] bg-(--accent-dim) px-4 py-6 mt-3">
+                    <span class="font-bold">My honest take:</span> Docker has one of the steepest initial learning
+                    curves in web development - but it's short. Once it clicks, usually after one or two real projects,
+                    you'll wonder how you ever worked without it. It's worth every hour of confusion.
+                </p>
+                <hr class="mt-7 border-(--border)">
+                <div class="flex justify-between mt-3">
+                    <div class="flex items-center gap-2 text-(--text-4) w-fit text-sm hover:text-(--accent) transform-all duration-200">
+                        <svg class="w-3.5 h-3.5 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>Back to Portfolio
+                    </div>
+                    <div class="text-(--text-4) text-sm">
+                        <p>Aug 1, 2026</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <footer class="border-t mt-25 mx-auto border-(--border) py-10  px-6">
+        <div class="max-w-4xl mx-auto px-10 text-xs flex justify-center text-(--text-4)">
+            © 2024 Akriti Maurya. All rights reserved.
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
